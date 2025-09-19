@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Techolution – Consulting. Cloud. AI.</title>
+    <meta name="description" content="Techolution – Modern IT consulting in cloud, AI, and digital transformation." />
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+
+    <!-- Load React and Babel -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
+    <!-- Load our CSS -->
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- Load our React application -->
+    <script type="text/babel" src="./src/main.jsx"></script>
+    
+    <script>
+      // Debug script to check if React is loaded
+      console.log('React is defined:', typeof React !== 'undefined');
+      console.log('ReactDOM is defined:', typeof ReactDOM !== 'undefined');
+      console.log('Babel is defined:', typeof Babel !== 'undefined');
+    </script>
+  </body>
+</html>

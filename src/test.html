@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>React Test</title>
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    #root { margin: 20px; padding: 20px; border: 1px solid #ddd; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <h1>React Test Page</h1>
+  <div id="root">Loading React...</div>
+
+  <script type="text/babel">
+    // Simple React component
+    function App() {
+      return (
+        <div>
+          <h2>Hello from React!</h2>
+          <p>If you can see this, React is working correctly.</p>
+          <p>React version: {React.version}</p>
+        </div>
+      );
+    }
+
+    // Render the app
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+    
+    console.log('React test completed');
+  </script>
+</body>
+</html>
